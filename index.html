@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buscador Star Wars</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Buscador de Personajes de Star Wars</h1>
+        <form id="buscar">
+            <label for="personajeID">Introduce el ID del personaje (ej: 1 para Luke):</label>
+            <input type="number" id="personajeID" min="1" required>
+            <button type="submit">Buscar</button>
+        </form>
+
+        <div id="cartaPersonaje" class="hidden">
+            <img id="imagenPersonaje" src="" alt="Imagen del personaje">
+            <h2 id="nombrePersonaje"></h2>
+            <div id="infoPersonaje">
+                <p><strong>Altura:</strong> <span id="alturaPersonaje"></span> cm</p>
+                <p><strong>Peso:</strong> <span id="pesoPersonaje"></span> kg</p>
+                <p><strong>Color de Pelo:</strong> <span id="peloPersonaje"></span></p>
+                <p><strong>Año de Nacimiento:</strong> <span id="fechaNacimiento"></span></p>
+            </div>
+        </div>
+        
+        <p id="error" class="hidden"></p>
+
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
